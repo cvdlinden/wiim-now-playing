@@ -1,6 +1,6 @@
 {
   "name": "wiim-now-playing",
-  "version": "1.9.13",
+  "version": "1.9.14",
   "description": "Show what the Wiim device is currently playing on a separate screen.",
   "main": "server/index.js",
   "scripts": {
@@ -18,7 +18,7 @@
   "dependencies": {
     "debug": "^4.4.3",
     "express": "^5.3.0",
-    "express-rate-limit": "^8.7.4",
+    "express-rate-limit": "^8.7.6",
     "node-ssdp": "^4.0.1",
     "socket.io": "^4.8.4",
     "unstorage": "^1.17.6",
