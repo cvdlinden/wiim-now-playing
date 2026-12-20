@@ -22,5 +22,8 @@
     "@parcel/transformer-webmanifest": "^2.16.4",
     "parcel": "^2.16.4",
     "shx": "^0.4.0"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
   }
 }
