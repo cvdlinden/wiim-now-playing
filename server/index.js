@@ -6,7 +6,7 @@
 // Express modules
 const express = require("express");
 const cors = require("cors");
-const rateLimit = require("express-rate-limit");
+const { rateLimit } = require("express-rate-limit");
 const app = express();
 
 // Node.js modules
