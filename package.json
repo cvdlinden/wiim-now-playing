@@ -20,7 +20,7 @@
     "debug": "^4.4.3",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.6",
-    "node-ssdp": "^4.0.1",
+    "node-ssdp": "^6.0.0",
     "socket.io": "^4.8.4",
     "unstorage": "^1.17.6",
     "upnp-device-client": "^1.0.2",
@@ -36,13 +36,24 @@
   },
   "overrides": {
     "vite": "^6.4.3",
-    "dompurify": "^3.4.12",
-    "esbuild": "^0.25.0"
+    "esbuild": "^0.25.0",
+    "katex": "^0.18.2",
+    "minimatch": "^11.0.8",
+    "glob": "^14.0.6"
   },
   "nodemonConfig": {
     "ignore": [
       "server/*.json",
       "client/**"
     ]
+  },
+  "_comments": {
+    "overrides": {
+      "vite": "Security fix for VitePress",
+      "esbuild": "Security fix (GHSA-67mh-4wv8-2f99) for VitePress",
+      "katex": "Security fix for Mermaid v11 (locked until vitepress-plugin-mermaid supports v13)",
+      "minimatch": "Security fix for Jest",
+      "glob": "Security fix for Jest"
+    }
   }
 }
