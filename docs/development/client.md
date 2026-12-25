@@ -25,7 +25,7 @@ To start editing the client side of thing, first start a [server side developmen
    ::: code-group
 
    ```console [From main folder]
-   ~/wiim-now-playing> npm run client-dev
+   ~/wiim-now-playing> npm run client:dev
 
    ...
 
@@ -78,7 +78,7 @@ If you feel happy about your changes in the client development server, your chan
    ::: code-group
 
    ```shell [From main folder]
-   npm run client-build
+   npm run client:build
    ```
 
    ```shell [From client folder]

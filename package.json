@@ -5,14 +5,14 @@
   "main": "server/index.js",
   "scripts": {
     "start": "nodemon",
-    "client-dev": "cd client && npm run start",
-    "client-build": "cd client && npm run build",
-    "test": "jest",
+    "client:dev": "npm --prefix client run start",
+    "client:build": "npm --prefix client run build",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
     "npm:install": "npm install && npm --prefix client install && npm --prefix _extras install",
-    "npm:update": "npm update --save && npm --prefix client update --save && npm --prefix _extras update --save"
+    "npm:update": "npm update --save && npm --prefix client update --save && npm --prefix _extras update --save",
+    "test": "jest"
   },
   "keywords": [],
   "author": "",
