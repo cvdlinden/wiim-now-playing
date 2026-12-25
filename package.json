@@ -1,17 +1,19 @@
 {
   "name": "wiim-now-playing",
-  "version": "1.9.15",
+  "version": "1.9.16",
   "description": "Show what the Wiim device is currently playing on a separate screen.",
   "main": "server/index.js",
   "scripts": {
     "start": "nodemon",
-    "client-dev": "cd client && npm run start",
-    "client-build": "cd client && npm run build",
-    "test": "jest",
+    "client:dev": "npm --prefix client run start",
+    "client:build": "npm --prefix client run build",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
-    "npm:update": "npm update --save && npm --prefix client update --save && npm --prefix _extras update --save"
+    "npm:install": "echo Installing main project... && npm install && echo Installing client... && npm --prefix client install && echo Installing _extras... && npm --prefix _extras install",
+    "npm:update": "echo Updating main project... && npm update --save && echo Updating client... && npm --prefix client update --save && echo Updating _extras... && npm --prefix _extras update --save",
+    "npm:audit": "(echo Auditing main project... && npm audit || exit 0) && (echo Auditing client... && npm --prefix client audit || exit 0) && (echo Auditing _extras... && npm --prefix _extras audit || exit 0)",
+    "test": "jest"
   },
   "keywords": [],
   "author": "",

@@ -44,7 +44,7 @@ jobs:
         run: npm ci
 
       - name: Build client
-        run: npm run client-build --if-present
+        run: npm run client:build --if-present
 
       - name: Run tests
         run: npm test
