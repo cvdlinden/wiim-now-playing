@@ -16,11 +16,8 @@ To start editing the client side of thing, first start a [server side developmen
    # Navigate to the wiim-now-playing folder, e.g.:
    cd wiim-now-playing
    
-   # From the WNP folder navigate to the client folder
-   cd client
-
-   # Install dependencies for the client development
-   npm install
+   # From the WNP folder run the following command:
+   npm run npm:install
    ```
 
 3. Now start the client side development server to from either direct in the client folder or from the main wiim-now-playing folder.

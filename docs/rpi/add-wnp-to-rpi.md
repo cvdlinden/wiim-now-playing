@@ -92,7 +92,8 @@ Now that we are sure that we have Git and Node.js available we can get the wiim-
    ```
 
    > [!CAUTION]
-   > *It may tell you about some vulnerabilities. Those can be ignored for now as they seem to not be infuential currently. Fixing those **will break**npm  the app though.*  
+   > *It may tell you about some vulnerabilities. Those can be ignored for the moment and will be handled through updates of WNP.  
+   Trying to fix by overriding packages **may break** the app!*  
    > *If it tells you there are errors, then please follow the instructions.*
 
 7. Now we can start the wiim-now-playing app in order to test if it works. Use:  
