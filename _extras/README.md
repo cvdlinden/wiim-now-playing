@@ -1,5 +1,11 @@
 # Extras
 
+## Debugging & UPnP Discovery
+
+To discover UPnP/DLNA devices on your local network or inspect their services and actions during development, check out the companion tool [https://github.com/cvdlinden/upnp-explorer](https://github.com/cvdlinden/upnp-explorer).
+
+The _extras folder will be deprecated in due time!
+
 ## Also see
 
 * [A Node implementation of a UPnP Explorer (using SSDP to discover your devices on your network)](https://github.com/cvdlinden/upnp-explorer)
